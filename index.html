@@ -1,30 +1,123 @@
 <!DOCTYPE html>
 <html lang="id">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Zarya - Zona Digital Fajar</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101b32">
+  <meta name="description" content="ZARYA — Exploring ideas. Building digital possibilities.">
+  <title>ZARYA — Beyond the Digital Frontier</title>
+  <link rel="icon" href="assets/zarya-mark.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header>
-    <h1>🌌 ZARYA</h1>
-    <p>Zona Digital Milik Fajar Mustakim</p>
+  <div class="space-backdrop" aria-hidden="true">
+    <div class="nebula nebula-a"></div><div class="nebula nebula-b"></div>
+    <div class="earth"><div class="earth-glow"></div></div>
+    <div class="starfield" id="starfield"></div>
+    <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+    <div class="satellite">✦</div>
+  </div>
+
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="ZARYA beranda">
+      <img src="assets/zarya-mark.svg" alt="" class="brand-mark">
+      <span>ZARYA<small>DIGITAL FRONTIER</small></span>
+    </a>
+    <nav class="nav-links">
+      <a href="#home">Beranda</a><a href="#projects">Proyek</a><a href="#about">Tentang</a>
+    </nav>
+    <div class="top-actions">
+      <span class="clock" id="clock">--:--:-- WIB</span>
+      <button class="theme-toggle" id="themeToggle" aria-label="Ganti tema">☼</button>
+      <button class="menu-toggle" id="menuToggle" aria-label="Buka menu">☰</button>
+    </div>
   </header>
 
   <main>
-    <section>
-      <h2>Selamat Datang</h2>
-      <p>Ini adalah website pribadi pertama Fajar yang dibangun bersama Nightfall 😎</p>
+    <section class="hero section" id="home">
+      <div class="hero-copy reveal">
+        <div class="eyebrow"><span class="live-dot"></span> INDEPENDENT DIGITAL INITIATIVE <span class="eyebrow-line"></span> ID-001</div>
+        <p class="hero-kicker">A NEW FRONTIER BEGINS HERE</p>
+        <h1>Beyond the<br><span>Digital</span> Frontier<span class="period">.</span></h1>
+        <p class="hero-description">Menjelajahi ide, merancang kemungkinan, dan membangun pengalaman digital yang berguna bagi banyak orang.</p>
+        <div class="hero-buttons">
+          <a class="button button-primary" href="#projects">Jelajahi proyek <span>↗</span></a>
+          <a class="text-link" href="#about">Kenali ZARYA <span>→</span></a>
+        </div>
+        <div class="hero-meta"><span>EST. 2026</span><i></i><span>CREATIVE TECHNOLOGY</span><i></i><span>INDONESIA</span></div>
+      </div>
+      <div class="hero-visual reveal">
+        <div class="visual-label label-top"><span>FIG. 01</span> ORBITAL OVERVIEW</div>
+        <div class="planet-ring ring-a"></div><div class="planet-ring ring-b"></div>
+        <div class="hero-planet"><div class="planet-shade"></div><div class="planet-crater c1"></div><div class="planet-crater c2"></div></div>
+        <div class="orbit-dot"></div>
+        <div class="floating-card card-coord"><small>COORDINATES</small><strong>06° 18′ S</strong><strong>106° 28′ E</strong></div>
+        <div class="floating-card card-status"><span class="status-pulse"></span><div><small>SYSTEM STATUS</small><strong>OPERATIONAL</strong></div></div>
+        <div class="character-orbit"><img src="assets/crew-astronaut.svg" alt="Ilustrasi astronaut ZARYA"></div>
+        <div class="visual-label label-bottom">EXPLORATION UNIT <span>/// 001</span></div>
+      </div>
+      <div class="scroll-cue"><span></span> SCROLL TO EXPLORE</div>
     </section>
-    <section>
-      <h2>Tentang Zarya</h2>
-      <p>Zarya adalah ruang digital tempat Fajar berbagi karya, info teknik otomotif, dan ide-ide gokil lainnya.</p>
+
+    <section class="ticker" aria-label="Motto ZARYA"><div class="ticker-track">
+      <span>EXPLORE IDEAS</span><b>✳</b><span>BUILD POSSIBILITIES</span><b>✳</b><span>CREATE WITH PURPOSE</span><b>✳</b><span>EXPLORE IDEAS</span><b>✳</b><span>BUILD POSSIBILITIES</span><b>✳</b>
+    </div></section>
+
+    <section class="section projects-section" id="projects">
+      <div class="section-heading reveal">
+        <div><p class="eyebrow">01 / OUR MISSIONS</p><h2>Projects in<br><span>motion.</span></h2></div>
+        <p class="section-intro">Setiap proyek adalah langkah kecil menuju kemungkinan yang lebih besar. Inilah yang sedang kami bangun.</p>
+      </div>
+      <div class="project-grid">
+        <a class="project-card project-live reveal" href="#" id="toraLink">
+          <div class="project-top"><span class="project-number">PROJECT / 001</span><span class="project-status"><i></i> AVAILABLE</span></div>
+          <div class="project-art tora-art"><div class="file-icon">↗<small>FILE</small></div><div class="conversion-line"></div><div class="format-pill">CONVERT / TRANSFORM</div></div>
+          <div class="project-info"><div><h3>Tora Converter</h3><p>Perangkat konversi file yang praktis dan mudah digunakan.</p></div><span class="project-arrow">↗</span></div>
+          <div class="project-tags"><span>UTILITY</span><span>WEB TOOL</span></div>
+        </a>
+        <article class="project-card project-soon reveal"><div class="project-top"><span class="project-number">PROJECT / 002</span><span class="project-status soon">IN DEVELOPMENT</span></div><div class="soon-art"><div class="signal-ring"></div><span>?</span><small>TRANSMISSION DETECTED</small></div><div class="project-info"><div><h3>Coming Soon</h3><p>Sebuah ide baru sedang dipersiapkan.</p></div><span class="project-arrow">↗</span></div><div class="project-tags"><span>CLASSIFIED</span><span>— — —</span></div></article>
+        <article class="project-card project-soon reveal"><div class="project-top"><span class="project-number">PROJECT / 003</span><span class="project-status soon">IN DEVELOPMENT</span></div><div class="soon-art pink"><div class="signal-ring"></div><span>?</span><small>NEW HORIZON AHEAD</small></div><div class="project-info"><div><h3>Coming Soon</h3><p>Ruang untuk kemungkinan berikutnya.</p></div><span class="project-arrow">↗</span></div><div class="project-tags"><span>CLASSIFIED</span><span>— — —</span></div></article>
+        <article class="project-card project-soon reveal"><div class="project-top"><span class="project-number">PROJECT / 004</span><span class="project-status soon">PLANNED</span></div><div class="soon-art blue"><div class="signal-ring"></div><span>?</span><small>AWAITING LAUNCH</small></div><div class="project-info"><div><h3>Coming Soon</h3><p>Eksperimen digital dalam tahap perencanaan.</p></div><span class="project-arrow">↗</span></div><div class="project-tags"><span>CLASSIFIED</span><span>— — —</span></div></article>
+        <article class="project-card project-soon reveal"><div class="project-top"><span class="project-number">PROJECT / 005</span><span class="project-status soon">PLANNED</span></div><div class="soon-art violet"><div class="signal-ring"></div><span>?</span><small>BEYOND THE UNKNOWN</small></div><div class="project-info"><div><h3>Coming Soon</h3><p>Perjalanan berikutnya belum selesai ditulis.</p></div><span class="project-arrow">↗</span></div><div class="project-tags"><span>CLASSIFIED</span><span>— — —</span></div></article>
+      </div>
+    </section>
+
+    <section class="about-section section" id="about">
+      <div class="about-grid">
+        <div class="about-art reveal"><div class="about-star">✳</div><div class="about-orbit"></div><div class="about-planet"></div><div class="about-caption">A SMALL TEAM OF BIG IDEAS <span>✦</span></div></div>
+        <div class="about-copy reveal"><p class="eyebrow">02 / THE INITIATIVE</p><h2>Ideas are<br>just the <span>beginning.</span></h2><p>ZARYA adalah ruang eksplorasi digital independen. Kami percaya teknologi bukan sekadar tentang hal baru, tetapi tentang menciptakan sesuatu yang benar-benar membantu.</p><p>Dimulai dari satu langkah, dikembangkan dengan rasa ingin tahu, dan diarahkan oleh tujuan yang jelas.</p>
+          <div class="creator"><div class="creator-avatar">FM</div><div><small>FOUNDER & CREATOR</small><strong>Fajar Mustakim</strong></div><span>INDONESIA 🇮🇩</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="vision-section section">
+      <div class="vision-panel reveal"><div class="vision-orb"></div><p class="eyebrow">03 / OUR VISION</p><h2>Small beginnings.<br><span>Infinite possibilities.</span></h2><p>Membangun produk digital yang kreatif, bermanfaat, dan dapat diakses lebih banyak orang.</p><div class="vision-coordinates">ZARYA / FUTURE SYSTEMS / 2026</div></div>
     </section>
   </main>
 
-  <footer>
-    <p>© 2025 Fajar Mustakim - Dibangun dengan semangat dan kopi ☕</p>
+  <footer class="footer">
+    <a class="brand" href="#home"><img src="assets/zarya-mark.svg" alt="" class="brand-mark"><span>ZARYA<small>DIGITAL FRONTIER</small></span></a>
+    <p>Exploring ideas. Building digital possibilities.</p>
+    <div class="footer-bottom"><span>© 2026 ZARYA. ALL SYSTEMS NOMINAL.</span><a href="#home">BACK TO TOP ↑</a></div>
   </footer>
+
+  <div class="welcome-overlay" id="welcomeOverlay" aria-hidden="true">
+    <div class="welcome-stars"></div><div class="welcome-planet"></div>
+    <div class="welcome-content">
+      <div class="welcome-logo"><img src="assets/zarya-mark.svg" alt=""><span>ZARYA</span></div>
+      <p class="eyebrow">INCOMING TRANSMISSION / 001</p>
+      <h2>Selamat datang<br>di frontier baru.</h2>
+      <p class="welcome-text" id="welcomeText"></p>
+      <div class="welcome-actions"><button class="button button-primary" id="exploreBtn">Let's explore <span>↗</span></button><button class="skip-btn" id="skipBtn">Lewati intro</button></div>
+      <div class="transmission-progress"><span></span></div>
+    </div>
+    <div class="welcome-character"><img src="assets/crew-astronaut.svg" alt="Anggota kru ZARYA"></div>
+    <div class="welcome-corner">ZARYA EXPLORATION PROGRAM <span>EST. 2026</span></div>
+  </div>
+  <script src="script.js"></script>
 </body>
 </html>
