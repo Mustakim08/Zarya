@@ -1,0 +1,1 @@
+u2netp.onnx: U-2-Net (Apache-2.0, github.com/xuebinqin/U-2-Net), diambil dari rilis rembg (github.com/danielgatis/rembg).
