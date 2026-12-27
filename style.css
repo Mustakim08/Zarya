@@ -14,3 +14,111 @@
 @media(max-width:900px){.site-header{padding-inline:20px}.main-nav{gap:0}.main-nav a{padding:8px 9px;font-size:12px}.support-link{font-size:11px;padding:8px 12px}.hero{grid-template-columns:1fr  .8fr;gap:10px;min-height:550px}.hero-art{scale:.85;transform-origin:center}.hero-planet{width:220px;height:220px}.station{scale:.85;right:-30px}.intro-strip{grid-template-columns:repeat(2,1fr)}.project-grid{grid-template-columns:1fr 1fr}.project-feature{grid-column:1/-1;display:grid;grid-template-columns:.85fr 1.15fr}.project-feature .project-visual{height:100%;min-height:250px}.creator-card{padding:34px}.contact-panel{padding:32px}.site-footer{grid-template-columns:auto 1fr}.footer-motto{grid-column:1/-1}}
 @media(max-width:640px){html{scroll-padding-top:72px}.site-header{height:70px;padding-inline:17px}.brand img{width:36px;height:36px}.brand b{font-size:17px}.brand small{font-size:8px}.menu-toggle{display:flex;flex-direction:column;justify-content:center;align-items:center;gap:5px;margin-left:auto;width:38px;height:38px}.menu-toggle i{width:15px;height:2px;background:var(--text);border-radius:2px}.main-nav{display:none;position:absolute;top:69px;left:12px;right:12px;padding:12px;background:var(--panel);border:1px solid var(--line);border-radius:16px;backdrop-filter:blur(18px);box-shadow:var(--shadow);flex-direction:column;align-items:stretch}.main-nav.open{display:flex}.main-nav a{font-size:14px;padding:10px 14px}.header-actions{gap:8px}.support-link{display:none}.theme-toggle{width:36px;height:36px}.section-wrap{padding-inline:19px}.hero{display:flex;flex-direction:column;align-items:stretch;padding-top:55px;padding-bottom:35px;gap:0;min-height:0}.hero-copy{max-width:none}.eyebrow{font-size:8px}.hello-pill{margin-top:22px}h1{font-size:clamp(43px,13vw,62px)}.hero-lead{font-size:14px}.hero-buttons{gap:9px}.button{font-size:12px;padding-inline:15px;min-height:43px}.hero-note{font-size:11px;margin-top:22px}.hero-art{height:300px;width:100%;scale:.83;transform-origin:top center;margin-top:8px;margin-bottom:-45px}.hero-planet{width:205px;height:205px}.station{scale:.7;right:-12px;top:5%}.art-caption{bottom:15px;left:4%;font-size:8px}.label-top{right:5%;top:10px}.intro-strip{padding:16px;gap:17px 10px;border-radius:16px}.strip-item{gap:9px}.strip-icon{width:33px;height:33px;font-size:18px}.strip-item b{font-size:12px}.strip-item small{font-size:10px}.section-space{padding-top:78px}.section-heading h2,.creator-copy h2,.contact-copy h2{font-size:32px}.section-heading p{font-size:13px}.about-grid{grid-template-columns:1fr}.about-main{padding:22px;grid-template-columns:1fr;gap:14px}.about-symbol{width:48px;height:48px;border-radius:15px;font-size:25px}.about-main h3{font-size:19px}.about-main p{font-size:13px}.about-side{grid-template-columns:1fr}.heading-row{align-items:start}.project-count{font-size:12px;padding-top:8px}.project-grid{grid-template-columns:1fr}.project-feature{display:block;grid-column:auto}.project-feature .project-visual{height:175px;min-height:0}.project-info{padding:20px}.project-info p{min-height:0}.coming-art{height:150px}.creator-card{grid-template-columns:1fr;padding:26px 23px 0}.creator-copy p{font-size:13px}.creator-visual{height:190px;margin-top:5px}.creator-planet{width:145px;height:145px}.creator-planet:after{width:215px;height:62px;top:75px;right:calc(50% - 107px)}.creator-visual img{width:83px;height:160px;right:8px}.creator-decoration{font-size:260px;right:8%;top:20%}.contact-panel{grid-template-columns:1fr;padding:26px 22px 0}.contact-copy p{font-size:13px}.contact-links{gap:8px}.social-button{font-size:11px;padding:9px 13px}.contact-art{height:170px}.signal-ring{width:135px;height:135px}.signal-core{width:55px;height:55px}.contact-art img{height:130px;width:70px}.site-footer{margin-top:65px;padding-top:27px;padding-bottom:30px;grid-template-columns:1fr auto;gap:10px}.site-footer p{grid-column:1/-1;grid-row:2}.footer-motto{grid-column:1/-1;grid-row:3}.copyright{font-size:9px}.planet-large{width:270px;height:270px;right:-190px;top:32%}.back-top{right:14px;bottom:14px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}}
+
+/* TORA PROJECT IDENTITY */
+
+.project-card--tora .project-visual {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    background:
+        radial-gradient(
+            circle at center,
+            rgba(230, 157, 65, .25),
+            transparent 65%
+        ),
+        linear-gradient(135deg, #171b2d, #30251e);
+}
+
+.project-card--tora .project-logo {
+    width: 125px;
+    height: 125px;
+    object-fit: contain;
+    z-index: 2;
+    filter: drop-shadow(0 0 18px rgba(255, 174, 75, .55));
+    transition: transform .5s ease, filter .5s ease;
+}
+
+.
+/* ==================================
+   TORA CONVERTER - PROJECT IDENTITY
+================================== */
+
+.project-card--tora {
+    background: #211810 !important;
+    border: 1px solid rgba(255, 161, 43, 0.28);
+    border-radius: 24px;
+    overflow: hidden;
+    color: #fff1de;
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.2);
+    transition:
+        transform .4s ease,
+        border-color .4s ease,
+        box-shadow .4s ease;
+}
+
+.project-card--tora:hover {
+    transform: translateY(-7px);
+    border-color: #ff9d26;
+    box-shadow: 0 15px 45px rgba(255, 145, 30, .13);
+}
+
+/* Bagian gambar */
+.project-card--tora .project-visual {
+    background:
+        radial-gradient(
+            circle,
+            rgba(255, 157, 38, .19),
+            transparent 65%
+        ),
+        linear-gradient(135deg, #302116, #17120e) !important;
+    border-bottom: 1px solid rgba(255, 161, 43, .18);
+}
+
+/* Logo */
+.project-card--tora .project-logo {
+    filter: drop-shadow(0 0 20px rgba(255, 151, 35, .45));
+}
+
+/* Bagian informasi */
+.project-card--tora .project-info {
+    background: linear-gradient(
+        145deg,
+        #211810,
+        #19130e
+    ) !important;
+    color: #fff1de;
+    padding: 24px;
+}
+
+/* Status */
+.project-card--tora .project-status {
+    color: #ffad45;
+    letter-spacing: 1.5px;
+    font-weight: 700;
+}
+
+/* Judul */
+.project-card--tora h2 {
+    color: #fff1de;
+}
+
+/* Deskripsi */
+.project-card--tora p {
+    color: #c9b8a3;
+    line-height: 1.8;
+}
+
+/* Tombol */
+.project-card--tora a {
+    color: #ffa12b !important;
+    font-weight: 700;
+    transition: .3s ease;
+}
+
+.project-card--tora a:hover {
+    color: #ffc477 !important;
+    text-shadow: 0 0 12px rgba(255, 161, 43, .5);
+}
