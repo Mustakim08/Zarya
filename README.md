@@ -1,21 +1,31 @@
-# ZARYA Website
+# ZARYA — Anime Edition
 
-Website statis responsif dengan tema NASA × anime, mode terang/gelap, intro sinematik, jam WIB, animasi scroll, dan lima slot proyek.
+Website statis ZARYA dengan konsep NASA × Anime.
 
-## Menjalankan
-1. Ekstrak ZIP.
-2. Buka `index.html` di browser, atau unggah seluruh isi folder ke hosting statis.
-3. Koneksi internet diperlukan untuk memuat font Google; website tetap memakai font cadangan jika offline.
+## Struktur deployment
 
-## Hal yang perlu kamu ubah
-- Buka `script.js`, cari `const TORA_URL = 'https://example.com';` lalu ganti dengan URL Tora Converter yang sebenarnya.
-- Periksa judul, deskripsi, dan informasi kontak sebelum website dipublikasikan. Bagian kontak tidak dibuat karena alamat kontak belum diberikan.
+Upload seluruh isi folder `ZARYA-Website` ke direktori web utama hosting (misalnya `/htdocs/`).
 
-## Struktur
-- `index.html` — struktur halaman.
-- `style.css` — tampilan, responsif, dan animasi.
-- `script.js` — tema, jam, intro, navigasi, dan interaksi.
-- `assets/` — logo dan ilustrasi astronaut SVG.
+Letakkan folder proyek Tora Converter sejajar dengan `index.html` ZARYA:
 
-## Catatan
-Ini adalah paket source code website statis, bukan website yang sudah di-hosting. Tidak memerlukan instalasi Node.js atau proses build.
+```text
+htdocs/
+├── index.html
+├── style.css
+├── script.js
+├── assets/
+└── ToraConverter/
+    └── index.html
+```
+
+Tautan kartu Tora Converter sudah diarahkan ke `ToraConverter/index.html`.
+
+## Fitur
+
+- Empat karakter kru anime original dengan ilustrasi full-body.
+- Bagian profil kru ZARYA.
+- Intro sambutan yang memilih karakter secara acak setiap sesi browser baru.
+- Tema terang/gelap dengan preferensi tersimpan.
+- Jam WIB, animasi latar, reveal saat scroll, dan layout responsif.
+
+Buka `index.html` melalui browser untuk melihat website.
