@@ -1,12 +1,10 @@
-# ZARYA — Anime Edition
+# ZARYA — Website Update
 
-Website statis ZARYA dengan konsep NASA × Anime.
+Website induk ZARYA dengan tema anime-antariksa, konten berbahasa Indonesia, tampilan responsif, mode terang/gelap, animasi latar CSS, dan SEO dasar.
 
-## Struktur deployment
+## Struktur hosting
 
-Upload seluruh isi folder `ZARYA-Website` ke direktori web utama hosting (misalnya `/htdocs/`).
-
-Letakkan folder proyek Tora Converter sejajar dengan `index.html` ZARYA:
+Letakkan isi folder ini di direktori yang sama dengan folder `ToraConverter`:
 
 ```text
 htdocs/
@@ -14,18 +12,20 @@ htdocs/
 ├── style.css
 ├── script.js
 ├── assets/
+│   ├── zarya-mark.svg
+│   └── mascot.webp
 └── ToraConverter/
     └── index.html
 ```
 
-Tautan kartu Tora Converter sudah diarahkan ke `ToraConverter/index.html`.
+Tautan proyek Tora Converter sudah diarahkan ke `./ToraConverter/index.html`.
 
-## Fitur
+## Sebelum dipublikasikan
 
-- Empat karakter kru anime original dengan ilustrasi full-body.
-- Bagian profil kru ZARYA.
-- Intro sambutan yang memilih karakter secara acak setiap sesi browser baru.
-- Tema terang/gelap dengan preferensi tersimpan.
-- Jam WIB, animasi latar, reveal saat scroll, dan layout responsif.
+Ganti `USERNAME_KAMU` pada dua tautan di `index.html` dengan username Instagram dan Saweria milikmu. Tautan tersebut berada di bagian `#kontak`.
 
-Buka `index.html` melalui browser untuk melihat website.
+## SEO
+
+Sudah disertakan judul halaman, deskripsi, kata kunci, canonical URL, Open Graph, Twitter Card, alt gambar, bahasa dokumen Indonesia, dan data terstruktur Person. Setelah situs stabil, tambahkan sitemap.xml dan daftarkan domain di Google Search Console.
+
+Tidak ada library JavaScript eksternal. Font Nunito Sans dan Space Mono dimuat dari Google Fonts; jika koneksi font gagal, situs memakai font sistem.
